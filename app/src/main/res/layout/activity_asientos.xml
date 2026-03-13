@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/negro">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:background="@color/negro_suave"
+        android:gravity="center_vertical"
+        android:paddingHorizontal="16dp">
+
+        <TextView
+            android:id="@+id/tvAsientosTitulo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Selecciona tus asientos"
+            android:textColor="@color/blanco"
+            android:textSize="18sp"
+            android:textStyle="bold"/>
+    </LinearLayout>
+
+    <!-- Pantalla del cine -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:text="▬▬▬▬  PANTALLA  ▬▬▬▬"
+        android:textColor="@color/gris_texto"
+        android:gravity="center"
+        android:textSize="13sp"
+        android:layout_marginTop="16dp"/>
+
+    <!-- Grilla de asientos -->
+    <GridView
+        android:id="@+id/gridAsientos"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:numColumns="6"
+        android:horizontalSpacing="8dp"
+        android:verticalSpacing="8dp"
+        android:padding="16dp"
+        android:stretchMode="columnWidth"/>
+
+    <!-- Leyenda -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:paddingVertical="8dp">
+
+        <TextView android:layout_width="16dp" android:layout_height="16dp"
+            android:background="@color/verde_asiento"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text=" Libre  " android:textColor="@color/gris_texto" android:textSize="12sp"/>
+
+        <TextView android:layout_width="16dp" android:layout_height="16dp"
+            android:background="@color/azul_asiento"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text=" Seleccionado  " android:textColor="@color/gris_texto" android:textSize="12sp"/>
+
+        <TextView android:layout_width="16dp" android:layout_height="16dp"
+            android:background="@color/rojo_asiento"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text=" Ocupado" android:textColor="@color/gris_texto" android:textSize="12sp"/>
+    </LinearLayout>
+
+    <!-- Resumen y botón -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@color/negro_suave"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/tvResumenAsientos"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Selecciona al menos un asiento"
+            android:textColor="@color/gris_texto"
+            android:textSize="13sp"
+            android:gravity="center"/>
+
+        <Button
+            android:id="@+id/btnConfirmar"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="Confirmar Selección"
+            android:textStyle="bold"
+            android:backgroundTint="@color/rojo_cine"
+            android:textColor="@color/blanco"
+            android:layout_marginTop="10dp"/>
+    </LinearLayout>
+
+</LinearLayout>

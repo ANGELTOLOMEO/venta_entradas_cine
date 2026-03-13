@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">CineApp</string>
+    <string name="bienvenida">Tu cine en tu bolsillo</string>
+    <string name="ver_cartelera">Ver Cartelera</string>
+    <string name="ver_historial">Mis Entradas</string>
+    <string name="seleccionar_horario">Seleccionar Horario</string>
+    <string name="seleccionar_asientos">Elegir Asientos</string>
+    <string name="confirmar_compra">Confirmar Compra</string>
+    <string name="precio_desde">Desde S/. </string>
+</resources>

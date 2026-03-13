@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@color/negro"
+    android:padding="32dp">
+
+    <!-- Ícono / Logo -->
+    <ImageView
+        android:id="@+id/imgLogo"
+        android:layout_width="260dp"
+        android:layout_height="260dp"
+        android:src="@drawable/logo_cine"
+        android:scaleType="fitCenter"/>
+
+    <!-- Nombre de la app -->
+    <TextView
+        android:id="@+id/tvAppName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="CineApp"
+        android:textColor="@color/rojo_cine"
+        android:textSize="42sp"
+        android:textStyle="bold"
+        android:layout_marginTop="8dp"/>
+
+    <!-- Slogan -->
+    <TextView
+        android:id="@+id/tvSlogan"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/bienvenida"
+        android:textColor="@color/gris_texto"
+        android:textSize="16sp"
+        android:layout_marginTop="8dp"/>
+
+    <!-- Separador -->
+    <View
+        android:layout_width="60dp"
+        android:layout_height="3dp"
+        android:background="@color/rojo_cine"
+        android:layout_marginTop="24dp"
+        android:layout_marginBottom="48dp"/>
+
+    <!-- Botón Ver Cartelera -->
+    <Button
+        android:id="@+id/btnVerCartelera"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="@string/ver_cartelera"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:backgroundTint="@color/rojo_cine"
+        android:textColor="@color/blanco"/>
+
+    <!-- Botón Historial -->
+    <Button
+        android:id="@+id/btnHistorial"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="@string/ver_historial"
+        android:textSize="16sp"
+        android:backgroundTint="@color/gris_oscuro"
+        android:textColor="@color/blanco"
+        android:layout_marginTop="12dp"/>
+
+</LinearLayout>

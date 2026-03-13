@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="rojo_cine">#E50914</color>
+    <color name="negro">#121212</color>
+    <color name="negro_suave">#1E1E1E</color>
+    <color name="gris_oscuro">#2C2C2C</color>
+    <color name="gris_texto">#AAAAAA</color>
+    <color name="blanco">#FFFFFF</color>
+    <color name="amarillo">#FFD700</color>
+    <color name="verde_asiento">#4CAF50</color>
+    <color name="rojo_asiento">#F44336</color>
+    <color name="azul_asiento">#2196F3</color>
+</resources>
